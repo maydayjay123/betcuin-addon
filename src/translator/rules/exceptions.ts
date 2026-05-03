@@ -1,0 +1,20 @@
+// Words that should never be transformed
+export const exceptions = new Set([
+  "bitcoin",
+  "betcuin",
+  "sha-256",
+  "sha256",
+  "cpu",
+  "http",
+  "https",
+  "url",
+  "api",
+  "json",
+  "xml",
+  "html",
+  "css",
+  "js",
+  "ts",
+  "i",
+  "a",
+]);
